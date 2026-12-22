@@ -125,6 +125,8 @@
 
 <p>The program differentiates originating scientific contributions, researcher-directed investigative operations, computational operations, scientific representations, attributed authority, and verification events.</p>
 
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program">Epistemic Research Program</a></li>
+
 <p>Scientific authority is examined as a provenance-dependent evidentiary relationship. The attributed evidentiary function of a scientific representation remains distinguishable from the originating Source Records supporting that function.</p>
 
 <h3>Research Areas</h3>
