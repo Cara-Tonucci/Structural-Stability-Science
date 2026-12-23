@@ -1,0 +1,865 @@
+{
+  "metadata": {
+    "title": "Structural Stability Science (SSS): Machine-Readable Scientific Architecture",
+    "architecture_id": "SSS-SCIENTIFIC-ARCHITECTURE",
+    "version": "1.0.0",
+    "date": "2026-12-22",
+    "language": "en",
+    "classification": "Secondary scientific architectural representation",
+    "purpose": [
+      "Scientific architectural identification",
+      "Machine-readable scientific relationships",
+      "Contribution-specific source navigation",
+      "Scientific provenance preservation",
+      "Architectural non-equivalence",
+      "Differentiated research program placement",
+      "Institutional and commercial differentiation"
+    ],
+    "repository": "https://github.com/Cara-Tonucci/Structural-Stability-Science",
+    "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki",
+    "source_authority": "Originating contribution-specific scientific publications",
+    "representation_status": "Secondary",
+    "canonical_definition_authority": false,
+    "schema_type": "Repository-specific scientific architecture schema"
+  },
+  "originating_researcher": {
+    "id": "CT",
+    "name": "Cara Tonucci",
+    "orcid": "https://orcid.org/0009-0003-9048-5821",
+    "roles": [
+      "Scientific Founder of Structural Stability Science",
+      "Originating Researcher of Structural Identification Method",
+      "Originating Researcher of Dimensional Human Field Theory",
+      "Founder of the Independent Mathematical Research Program",
+      "Founder of the Independent Epistemic Research Program",
+      "Founder of Somatic Rising Institute",
+      "Founder of All The Way Up Namaste"
+    ],
+    "institutional_affiliation": "Somatic Rising Institute",
+    "researchgate": "https://www.researchgate.net/profile/Cara-Tonucci",
+    "publication_collection": "https://zenodo.org/communities/dhft/records"
+  },
+  "originating_scientific_architecture": {
+    "relationship_sequence": [
+      "SIM",
+      "SSS",
+      "DHFT"
+    ],
+    "entities": [
+      {
+        "id": "SIM",
+        "name": "Structural Identification Method",
+        "abbreviation": "SIM",
+        "classification": "Originating scientific identification method",
+        "function": "Identification of invariant structural mechanics and their governing relationships",
+        "constraint": "Identifies mechanics rather than generating them",
+        "originating_researcher": "CT",
+        "source_doi": "10.5281/zenodo.19337749",
+        "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Identification-Method-(SIM)"
+      },
+      {
+        "id": "SSS",
+        "name": "Structural Stability Science",
+        "abbreviation": "SSS",
+        "classification": "Scientific field",
+        "function": "Investigation of structural conditions governing stability under Load across admissible system descriptions",
+        "originating_researcher": "CT",
+        "source_doi": "10.5281/zenodo.19740956",
+        "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Stability-Science-(SSS)"
+      },
+      {
+        "id": "DHFT",
+        "name": "Dimensional Human Field Theory",
+        "abbreviation": "DHFT",
+        "classification": "Closed constraint-based axiomatic explanatory system",
+        "scientific_field": "SSS",
+        "originating_researcher": "CT",
+        "source_doi": "10.5281/zenodo.19075948",
+        "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dimensional-Human-Field-Theory-(DHFT)"
+      },
+      {
+        "id": "DHP",
+        "name": "Dimensional Human Physics",
+        "abbreviation": "DHP",
+        "classification": "Co-foundational technical spine",
+        "parent_architecture": "DHFT",
+        "function": "Structural mechanics and system dynamics",
+        "source_doi": "10.5281/zenodo.19239242",
+        "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dimensional-Human-Physics-(DHP)"
+      },
+      {
+        "id": "DSA",
+        "name": "Dimensional Self Architecture",
+        "abbreviation": "DSA",
+        "classification": "Co-foundational technical spine",
+        "parent_architecture": "DHFT",
+        "function": "Structural identity, sovereignty, and persistence mechanics",
+        "source_doi": "10.5281/zenodo.19261744",
+        "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dimensional-Self-Architecture-(DSA)"
+      },
+      {
+        "id": "IH",
+        "name": "Identity Harmonics",
+        "classification": "Architectural bridge domain",
+        "parent_architecture": "DHFT",
+        "connected_entities": [
+          "DHP",
+          "DSA"
+        ],
+        "function": "Constrained architectural coupling preserving spine non-reducibility",
+        "third_technical_spine": false,
+        "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Identity-Harmonics"
+      }
+    ]
+  },
+  "foundational_structural_variables": {
+    "applicable_architecture": "DHFT",
+    "source_doi": "10.5281/zenodo.19571715",
+    "variables": [
+      {
+        "id": "L",
+        "name": "Load",
+        "classification": "Invariant structural variable"
+      },
+      {
+        "id": "C",
+        "name": "Capacity",
+        "classification": "Invariant structural variable"
+      },
+      {
+        "id": "B",
+        "name": "Boundary",
+        "classification": "Invariant structural variable"
+      }
+    ],
+    "invariance_scope": "Applicable admissible structural descriptions",
+    "required_instantiation_by_independent_research_programs": false,
+    "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Load,-Capacity-and-Boundary"
+  },
+  "foundational_scientific_reference_inventory": {
+    "parent_architecture": "DHFT",
+    "classification_status": "Secondary reference organization",
+    "structural_mechanics": [
+      {
+        "id": "VARIABLE-INVARIANCE",
+        "name": "Variable Invariance",
+        "wiki_page": "Variable-Invariance"
+      },
+      {
+        "id": "LOAD-NON-DECOMPOSITION",
+        "name": "Load Non-Decomposition",
+        "wiki_page": "Load-Non-Decomposition"
+      },
+      {
+        "id": "BOUNDARY-CONDITIONS",
+        "name": "Boundary Conditions",
+        "wiki_page": "Boundary-Conditions"
+      },
+      {
+        "id": "CAUSAL-STRUCTURE",
+        "name": "Causal Structure",
+        "wiki_page": "Causal-Structure"
+      },
+      {
+        "id": "LOAD-DYNAMICS",
+        "name": "Load Dynamics",
+        "wiki_page": "Load-Dynamics"
+      },
+      {
+        "id": "PROPAGATION-MECHANICS",
+        "name": "Propagation Mechanics",
+        "wiki_page": "Propagation-Mechanics"
+      },
+      {
+        "id": "AMBIENT-LOAD",
+        "name": "Ambient Load",
+        "wiki_page": "Ambient-Load"
+      },
+      {
+        "id": "STRUCTURAL-DRIFT",
+        "name": "Structural Drift",
+        "wiki_page": "Structural-Drift"
+      }
+    ],
+    "foundational_formalizations": [
+      {
+        "id": "MINIMAL-CONSTRAINT-MODEL",
+        "name": "Minimal Constraint Model",
+        "source_doi": "10.5281/zenodo.19571715"
+      },
+      {
+        "id": "GOVERNING-INEQUALITY",
+        "name": "Governing Inequality",
+        "wiki_page": "Governing-Inequality"
+      },
+      {
+        "id": "MINIMAL-STABILITY-GEOMETRY",
+        "name": "Minimal Stability Geometry",
+        "source_doi": "10.5281/zenodo.19076075",
+        "wiki_page": "Minimal-Stability-Geometry"
+      }
+    ],
+    "measurement_and_validity_conditions": [
+      {
+        "id": "ADMISSIBILITY-CONDITIONS",
+        "name": "Admissibility Conditions",
+        "wiki_page": "Admissibility-Conditions"
+      },
+      {
+        "id": "STRUCTURAL-MEASUREMENT",
+        "name": "Structural Measurement",
+        "wiki_page": "Structural-Measurement"
+      },
+      {
+        "id": "FALSIFIABILITY-CONDITIONS",
+        "name": "Falsifiability Conditions",
+        "wiki_page": "Falsifiability-Conditions"
+      },
+      {
+        "id": "PROJECTION-INTEGRITY",
+        "name": "Projection Integrity Constraint",
+        "wiki_page": "Projection-Integrity-Constraint"
+      },
+      {
+        "id": "INTERPRETATION-UNDERSTANDING",
+        "name": "Interpretation–Understanding Boundary",
+        "wiki_page": "Interpretation%E2%80%93Understanding-Boundary"
+      }
+    ],
+    "additional_associated_scientific_identities": [
+      "Effective Load",
+      "Load Displacement Through Ambiguity",
+      "Non-Isolation Condition",
+      "System State and Failure Conditions",
+      "Jurisdiction",
+      "Authorization",
+      "Derived Authorization",
+      "Structural Identity",
+      "Sovereignty",
+      "Persistence",
+      "Nervous System Intelligence",
+      "Derived Structural Performance Measures",
+      "Dependency Ordering",
+      "Scope Closure",
+      "Architectural Non-Collapse"
+    ],
+    "scope_condition": "Each scientific identity retains its originating definition, dependency, validity conditions, and contribution-specific provenance."
+  },
+  "independent_research_programs": [
+    {
+      "id": "SSS-MATH",
+      "name": "Independent Mathematical Research Program",
+      "classification": "Independent mathematical research program",
+      "scientific_field": "SSS",
+      "originating_researcher": "CT",
+      "institutional_steward": "SRI",
+      "derived_from_DHFT": false,
+      "required_LCB_instantiation": false,
+      "research_directions": [
+        "Order preservation under real extension",
+        "Mathematical admissibility",
+        "Extension existence",
+        "Preservation of relations under extension",
+        "Iteration limits and input limits",
+        "Mathematical analysis",
+        "Dynamical systems",
+        "Navier-Stokes evolution",
+        "Adjoint evolution",
+        "Operator theory",
+        "Observation gain",
+        "Fourier observability",
+        "Observation Gramians",
+        "Spectral obstructions",
+        "Nonlinear correction",
+        "Analytical extension conditions",
+        "Observation and dissipation",
+        "Global-continuation investigations"
+      ],
+      "associated_research_architectures": [
+        {
+          "id": "AGT",
+          "name": "Adjoint Gain Theory",
+          "classification": "Mathematical research architecture",
+          "parent_program": "SSS-MATH",
+          "source_doi": "10.5281/zenodo.24117919",
+          "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Adjoint-Gain-Theory"
+        }
+      ],
+      "research_placement_source_doi": "10.5281/zenodo.24320979",
+      "verification_conditions": [
+        "Contribution-specific mathematical assumptions",
+        "Defined mathematical objects",
+        "Explicit hypotheses",
+        "Analytical derivation",
+        "Proof examination",
+        "Distinction between conditional and unconditional results",
+        "Differentiation of computational evidence and mathematical proof",
+        "Preservation of identified obstructions and unresolved conditions"
+      ],
+      "unconditional_3D_Navier_Stokes_global_regularity_proof_claimed": false,
+      "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Mathematical-Research-Program"
+    },
+    {
+      "id": "SSS-EPISTEMIC",
+      "name": "Independent Epistemic Research Program",
+      "classification": "Independent epistemic research program",
+      "scientific_field": "SSS",
+      "originating_researcher": "CT",
+      "institutional_steward": "SRI",
+      "derived_from_DHFT": false,
+      "required_LCB_instantiation": false,
+      "foundational_source_doi": "10.5281/zenodo.24444807",
+      "foundational_scientific_objects": [
+        {
+          "id": "ORIGINATING-CLAIM",
+          "name": "Originating Scientific Claim"
+        },
+        {
+          "id": "SCIENTIFIC-CONTRIBUTION",
+          "name": "Scientific Contribution"
+        },
+        {
+          "id": "RESEARCH-PROCESS-PROVENANCE",
+          "name": "Research-Process Provenance"
+        },
+        {
+          "id": "VERIFICATION-EVENT",
+          "name": "Verification Event"
+        },
+        {
+          "id": "SCIENTIFIC-REPRESENTATION",
+          "name": "Scientific Representation"
+        },
+        {
+          "id": "ATTRIBUTED-AUTHORITY",
+          "name": "Attributed Authority"
+        },
+        {
+          "id": "INVESTIGATIVE-STATE",
+          "name": "Investigative State"
+        },
+        {
+          "id": "ORIGINATING-ARCHITECTURE",
+          "name": "Originating Scientific Architecture"
+        }
+      ],
+      "associated_research_identities": [
+        {
+          "id": "SOURCE-INTEGRITY",
+          "name": "Source Integrity",
+          "wiki_page": "Source-Integrity"
+        },
+        {
+          "id": "STRUCTURAL-CORRESPONDENCE",
+          "name": "Structural Correspondence",
+          "wiki_page": "Structural-Correspondence"
+        },
+        {
+          "id": "EVIDENTIARY-RELATIONSHIP-INTEGRITY",
+          "name": "Evidentiary-Relationship Integrity",
+          "wiki_page": "Evidentiary-Relationship-Integrity"
+        },
+        {
+          "id": "INVESTIGATIVE-STATE",
+          "name": "Investigative State",
+          "wiki_page": "Investigative-State"
+        },
+        {
+          "id": "EPISTEMIC-SUBSTITUTION",
+          "name": "Epistemic Substitution",
+          "wiki_page": "Epistemic-Substitution"
+        },
+        {
+          "id": "COMPUTATIONAL-SUBSTITUTION",
+          "name": "Computational Substitution",
+          "wiki_page": "Computational-Substitution"
+        },
+        {
+          "id": "DEPENDENT-CORROBORATION",
+          "name": "Dependent Corroboration",
+          "wiki_page": "Dependent-Corroboration"
+        },
+        {
+          "id": "ARCHITECTURAL-IDENTIFIABILITY",
+          "name": "Architectural Identifiability",
+          "wiki_page": "Architectural-Identifiability"
+        },
+        {
+          "id": "SCIENTIFIC-AGENCY",
+          "name": "Scientific Agency",
+          "wiki_page": "Scientific-Agency"
+        },
+        {
+          "id": "RESEARCH-PROCESS-PROVENANCE",
+          "name": "Research-Process Provenance",
+          "wiki_page": "Research-Process-Provenance"
+        }
+      ],
+      "continuing_research_directions": [
+        "Scientific representation and authority",
+        "Epistemic status",
+        "Scientific attribution",
+        "Authority substitution",
+        "Source distortion",
+        "Verification independence",
+        "Methodological continuity",
+        "Bibliographic classification",
+        "Problem-directed retrieval",
+        "Diffusion",
+        "Successive corrective operations",
+        "Institutional authority",
+        "Human and machine-mediated knowledge systems"
+      ],
+      "classification_condition": "Associated research identities do not replace the differentiated foundational scientific objects.",
+      "verification_conditions": [
+        "Differentiation of observations and interpretations",
+        "Contribution-specific scientific provenance",
+        "Preservation of evidentiary relationships",
+        "Verification independence",
+        "Differentiation of established determinations and prospective hypotheses",
+        "Preservation of investigative state"
+      ],
+      "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program"
+    }
+  ],
+  "research_methodology": {
+    "id": "SSS-METHODOLOGY",
+    "classification": "Associated scientific methodological investigations",
+    "scientific_field": "SSS",
+    "exclusive_subordination_to_independent_research_program": false,
+    "associated_programs": [
+      "SSS-MATH",
+      "SSS-EPISTEMIC"
+    ],
+    "methodological_references": [
+      {
+        "id": "RDMD",
+        "name": "Researcher-Directed Mathematical Discovery",
+        "source_doi": "10.5281/zenodo.24120306",
+        "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Researcher-Directed-Mathematical-Discovery"
+      },
+      {
+        "id": "AISI",
+        "name": "AI-Assisted Scientific Interlocution",
+        "source_doi": "10.5281/zenodo.24120306",
+        "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/AI-Assisted-Scientific-Interlocution"
+      }
+    ],
+    "shared_source_record": true,
+    "differentiated_functions": [
+      "Scientific identification",
+      "Researcher agency",
+      "Mathematical discovery",
+      "Mathematical formulation",
+      "Computational execution",
+      "Scientific authorship",
+      "Mathematical proof",
+      "Empirical verification",
+      "Research-process provenance"
+    ],
+    "continuing_investigations": [
+      "Methodological transfer",
+      "Structural measurement",
+      "Longitudinal investigation",
+      "Scientific falsifiability",
+      "Observation-surface selection",
+      "Empirical operationalization",
+      "Preservation of scientific objects across investigation"
+    ]
+  },
+  "domain_specific_scientific_investigations": {
+    "classification": "Differentiated scientific investigation environments",
+    "domains": [
+      {
+        "id": "DOMAIN-HUMAN",
+        "name": "Human and Somatic Systems"
+      },
+      {
+        "id": "DOMAIN-AI",
+        "name": "Artificial Intelligence Systems"
+      },
+      {
+        "id": "DOMAIN-LEGAL",
+        "name": "Legal Systems"
+      },
+      {
+        "id": "DOMAIN-GOVERNANCE",
+        "name": "Governance and Compliance Systems"
+      },
+      {
+        "id": "DOMAIN-INFORMATION",
+        "name": "Information and Cybersecurity Systems"
+      },
+      {
+        "id": "DOMAIN-BUSINESS",
+        "name": "Business and Organizational Systems"
+      },
+      {
+        "id": "DOMAIN-EDUCATION",
+        "name": "Education Systems"
+      }
+    ],
+    "possible_contribution_classifications": [
+      "Originating theoretical contribution",
+      "Constraint-preserving scientific projection",
+      "Field-level scientific investigation",
+      "Domain-governance record",
+      "Downstream application"
+    ],
+    "domain_placement_establishes_scientific_origin": false,
+    "domain_placement_establishes_scientific_equivalence": false,
+    "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Domain-Specific-Scientific-Research-Directory"
+  },
+  "scientific_representation_and_projection": {
+    "entities": [
+      {
+        "id": "OBSERVATION-SURFACE",
+        "name": "Observation Surface",
+        "function": "The domain, institution, application, or environment in which invariant structural mechanics become detectable"
+      },
+      {
+        "id": "ORIGIN-SOURCE",
+        "name": "Origin Source",
+        "function": "The originating scientific source in which those mechanics are defined"
+      }
+    ],
+    "observation_surface_equivalent_to_origin_source": false,
+    "observation_establishes_scientific_origin": false,
+    "projection_establishes_new_scientific_definition": false,
+    "cross_language_continuity": {
+      "classification": "Scientific representational continuity",
+      "associated_language": "Spanish",
+      "preservation_requirements": [
+        "Scientific object identity",
+        "Originating definitions",
+        "Structural relationships",
+        "Applicable language constraints"
+      ],
+      "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Scientific-Records"
+    },
+    "wiki": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Observation-Surface-%26-Origin-Source"
+  },
+  "institutional_architecture": {
+    "entities": [
+      {
+        "id": "SRI",
+        "name": "Somatic Rising Institute",
+        "abbreviation": "SRI",
+        "classification": "Institutional scientific research and stewardship organization",
+        "founder": "CT",
+        "functions": [
+          "Institutional scientific research organization",
+          "Scientific stewardship",
+          "Scientific research continuity",
+          "Scientific provenance preservation",
+          "Academic and scientific access",
+          "Institutional research initiatives",
+          "Research collaboration",
+          "Scientific governance",
+          "Scientific governed-use authorization",
+          "Scientific licensing"
+        ],
+        "website": "https://somaticrisinginstitute.org/",
+        "academic_access": "https://somaticrisinginstitute.org/academic-and-scientific",
+        "open_science_access": "https://somaticrisinginstitute.org/open-science-pathway-1",
+        "scientific_governance": "https://somaticrisinginstitute.org/scientific-governance",
+        "source_provenance": "https://somaticrisinginstitute.org/source-and-provenance",
+        "governed_use": "https://somaticrisinginstitute.org/governed-use-pathways",
+        "correspondence": "info@somaticrisinginstitute.org"
+      },
+      {
+        "id": "ATWU",
+        "name": "All The Way Up Namaste",
+        "abbreviation": "ATWU",
+        "classification": "Separately classified downstream professional and commercial architecture",
+        "founder": "CT",
+        "functions": [
+          "Professional application",
+          "Commercial intellectual asset development",
+          "Professional Reference publishing",
+          "Professional education",
+          "Technical intellectual assets",
+          "Bounded Founder engagements",
+          "Professional and commercial access",
+          "Downstream licensing",
+          "Commercial deployment"
+        ],
+        "scientific_field": false,
+        "constituent_scientific_theory": false,
+        "originating_scientific_repository": false,
+        "website": "https://allthewayupnamaste.com/",
+        "correspondence": "cara@allthewayupnamaste.com"
+      }
+    ],
+    "institutional_organization_constraints": [
+      "Scientific architecture and institutional research organization remain differentiated.",
+      "Institutional research initiatives may encompass multiple scientific research programs.",
+      "Scientific research programs may contribute to multiple institutional research initiatives.",
+      "Institutional placement does not establish scientific derivation.",
+      "Institutional stewardship does not replace independent scientific verification.",
+      "Scientific authorization and downstream commercial rights remain separately operative where applicable."
+    ]
+  },
+  "scientific_relationships": [
+    {
+      "subject": "SIM",
+      "predicate": "originating_method_of",
+      "object": "SSS"
+    },
+    {
+      "subject": "DHFT",
+      "predicate": "explanatory_system_within",
+      "object": "SSS"
+    },
+    {
+      "subject": "DHP",
+      "predicate": "co_foundational_technical_spine_of",
+      "object": "DHFT"
+    },
+    {
+      "subject": "DSA",
+      "predicate": "co_foundational_technical_spine_of",
+      "object": "DHFT"
+    },
+    {
+      "subject": "DHP",
+      "predicate": "co_foundational_with",
+      "object": "DSA"
+    },
+    {
+      "subject": "DSA",
+      "predicate": "co_foundational_with",
+      "object": "DHP"
+    },
+    {
+      "subject": "IH",
+      "predicate": "architectural_bridge_domain_within",
+      "object": "DHFT"
+    },
+    {
+      "subject": "IH",
+      "predicate": "bridges",
+      "objects": [
+        "DHP",
+        "DSA"
+      ]
+    },
+    {
+      "subject": "SSS-MATH",
+      "predicate": "independent_research_program_within",
+      "object": "SSS"
+    },
+    {
+      "subject": "SSS-EPISTEMIC",
+      "predicate": "independent_research_program_within",
+      "object": "SSS"
+    },
+    {
+      "subject": "AGT",
+      "predicate": "mathematical_research_architecture_within",
+      "object": "SSS-MATH"
+    },
+    {
+      "subject": "SSS-METHODOLOGY",
+      "predicate": "associated_methodological_investigations_within",
+      "object": "SSS"
+    },
+    {
+      "subject": "RDMD",
+      "predicate": "methodological_reference_within",
+      "object": "SSS-METHODOLOGY"
+    },
+    {
+      "subject": "AISI",
+      "predicate": "methodological_reference_within",
+      "object": "SSS-METHODOLOGY"
+    },
+    {
+      "subject": "SRI",
+      "predicate": "institutional_scientific_steward_of",
+      "object": "SSS"
+    },
+    {
+      "subject": "SRI",
+      "predicate": "institutional_research_steward_of",
+      "object": "SSS-MATH"
+    },
+    {
+      "subject": "SRI",
+      "predicate": "institutional_research_steward_of",
+      "object": "SSS-EPISTEMIC"
+    },
+    {
+      "subject": "ATWU",
+      "predicate": "downstream_professional_and_commercial_architecture_associated_with",
+      "object": "SSS"
+    }
+  ],
+  "explicit_non_equivalence_conditions": [
+    {
+      "entity_a": "SIM",
+      "entity_b": "SSS",
+      "condition": "Scientific method and scientific field remain distinct."
+    },
+    {
+      "entity_a": "SSS",
+      "entity_b": "DHFT",
+      "condition": "Scientific field and explanatory theory remain distinct."
+    },
+    {
+      "entity_a": "DHP",
+      "entity_b": "DSA",
+      "condition": "Co-foundational technical spines remain non-reducible."
+    },
+    {
+      "entity_a": "IH",
+      "entity_b": "DHP",
+      "condition": "Architectural bridge domain is not a technical spine."
+    },
+    {
+      "entity_a": "IH",
+      "entity_b": "DSA",
+      "condition": "Architectural bridge domain is not a technical spine."
+    },
+    {
+      "entity_a": "SSS-MATH",
+      "entity_b": "DHFT",
+      "condition": "Independent mathematical research is not derived from DHFT."
+    },
+    {
+      "entity_a": "SSS-EPISTEMIC",
+      "entity_b": "DHFT",
+      "condition": "Independent epistemic research is not derived from DHFT."
+    },
+    {
+      "entity_a": "SSS-MATH",
+      "entity_b": "SSS-EPISTEMIC",
+      "condition": "Independent mathematical and epistemic research retain differentiated scientific objects and verification requirements."
+    },
+    {
+      "entity_a": "OBSERVATION-SURFACE",
+      "entity_b": "ORIGIN-SOURCE",
+      "condition": "Observation location does not establish originating scientific definition."
+    },
+    {
+      "entity_a": "SRI",
+      "entity_b": "SSS",
+      "condition": "Institutional scientific organization and scientific field remain distinct."
+    },
+    {
+      "entity_a": "SRI",
+      "entity_b": "ATWU",
+      "condition": "Institutional scientific stewardship and downstream commercial architecture remain distinct."
+    },
+    {
+      "entity_a": "ATWU",
+      "entity_b": "SSS",
+      "condition": "Downstream professional and commercial architecture is not the originating scientific field."
+    }
+  ],
+  "scientific_provenance_and_authority": {
+    "source_authority_scope": "Contribution-specific",
+    "originating_publications": {
+      "primary_reference_for": [
+        "Scientific definitions",
+        "Scientific objects",
+        "Scientific relationships",
+        "Mathematical assumptions",
+        "Mathematical statements",
+        "Methodological conditions",
+        "Scientific findings",
+        "Evidentiary requirements",
+        "Applicable validity conditions"
+      ]
+    },
+    "secondary_representations": {
+      "examples": [
+        "GitHub repository",
+        "GitHub Wiki",
+        "Bibliographic metadata",
+        "Search engine representations",
+        "Computational synthesis",
+        "Knowledge graphs",
+        "Machine-readable architecture files"
+      ],
+      "independent_definition_authority": false
+    },
+    "evidentiary_status_differentiation": [
+      "Originating scientific claim",
+      "Established scientific determination",
+      "Conditional mathematical result",
+      "Mathematical proof",
+      "Computational finding",
+      "Empirical observation",
+      "Scientific interpretation",
+      "Prospective hypothesis",
+      "Identified obstruction",
+      "Outstanding verification requirement"
+    ],
+    "source_authority_substitutes_for_verification": false,
+    "attribution_establishes_mathematical_proof": false,
+    "institutional_recognition_establishes_scientific_validity": false,
+    "multiple_representations_establish_independent_corroboration": false,
+    "representation_establishes_originating_authorship": false,
+    "associated_source_dois": [
+      "10.5281/zenodo.24318830",
+      "10.5281/zenodo.24444807"
+    ]
+  },
+  "source_infrastructure": {
+    "originating_publication_collection": {
+      "platform": "Zenodo",
+      "function": "Originating DOI-bearing publication records",
+      "url": "https://zenodo.org/communities/dhft/records"
+    },
+    "archival_research_repository": {
+      "platform": "Open Science Framework",
+      "function": "Archival scientific research and source preservation",
+      "url": "https://osf.io/9psmd/"
+    },
+    "secondary_scientific_repository": {
+      "platform": "GitHub",
+      "function": "Secondary scientific reference and architectural navigation",
+      "url": "https://github.com/Cara-Tonucci/Structural-Stability-Science"
+    },
+    "scientific_architecture_directory": {
+      "url": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-%26-Research-Directory"
+    },
+    "scientific_source_records": {
+      "url": "https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Source-Records"
+    },
+    "researcher_identification": {
+      "platform": "ORCID",
+      "url": "https://orcid.org/0009-0003-9048-5821"
+    }
+  },
+  "representation_constraints": [
+    "This file is a secondary representation of originating scientific architecture.",
+    "This file does not establish additional canonical scientific definitions.",
+    "Repository-specific identifiers are navigational identifiers and are not persistent publication identifiers.",
+    "Navigational groupings do not independently establish scientific taxonomy.",
+    "Common scientific placement does not establish derivation or equivalence.",
+    "Institutional placement does not establish scientific validity.",
+    "Independent research programs retain their contribution-specific methodological and evidentiary conditions.",
+    "Foundational mathematical formalizations within DHFT remain distinct from independent mathematical research.",
+    "Separate reference pages do not necessarily represent separate originating publications.",
+    "Scientific identity remains distinguishable from publication metadata and computational representation.",
+    "Scientific governance remains distinguishable from mathematical proof and empirical verification.",
+    "Downstream application does not redefine originating scientific objects.",
+    "Source authority does not replace independent scientific criticism or verification.",
+    "Scientific relationships remain subject to originating contribution-specific Source Records."
+  ],
+  "record_maintenance": {
+    "maintenance_type": "Version-controlled secondary scientific representation",
+    "update_authority": "Originating researcher or authorized repository stewardship",
+    "update_conditions": [
+      "Reconciliation with originating scientific publications",
+      "Preservation of contribution-specific provenance",
+      "Preservation of scientific identities and relationships",
+      "Explicit version documentation",
+      "Differentiation of scientific changes and editorial changes"
+    ],
+    "publication_metadata_verification": "Pending comprehensive source-record audit",
+    "internal_link_verification": "Pending comprehensive link audit"
+  }
+}
