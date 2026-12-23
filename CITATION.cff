@@ -1,11 +1,11 @@
-
 cff-version: 1.2.0
 
 message: >-
-  For scientific definitions, mathematical relations, theorems,
-  propositions, and technical findings, cite the applicable
-  originating DOI-bearing publications. To reference this
-  GitHub repository as a scientific directory and secondary
+  For scientific definitions, structural relationships, mathematical
+  theorems, propositions, methodological contributions, epistemic
+  distinctions, and technical findings, cite the applicable originating
+  DOI-bearing publications. To reference this GitHub repository as a
+  scientific directory, architectural reference, and secondary
   preservation record, use the repository citation provided here.
 
 authors:
@@ -17,25 +17,54 @@ authors:
 title: "Structural Stability Science (SSS): Scientific Repository and Source Navigation"
 
 abstract: >-
-  Secondary scientific repository providing technical reference,
-  preservation, publication navigation, and source-provenance
-  information for Structural Stability Science (SSS). The
-  repository documents the foundational scientific architecture,
-  including the Structural Identification Method (SIM),
-  Dimensional Human Field Theory (DHFT), Dimensional Human
-  Physics (DHP), and Dimensional Self Architecture (DSA).
-  It also provides navigation to the independent mathematical
-  research program, including order preservation, admissibility,
-  mathematical analysis, dynamical systems, Navier-Stokes
-  investigations, operator theory, and observability.
-  Independent mathematical research retains its own
-  publication lineage, mathematical assumptions, results,
-  and research status. Institutional inclusion within SSS
-  does not establish mathematical derivation from DHFT.
-  Individual DOI-bearing scientific and mathematical
-  publications retain primary source authority.
-  Somatic Rising Institute (SRI) provides institutional
-  scientific stewardship and research access.
+  Secondary scientific repository providing architectural identification,
+  technical reference, preservation, research navigation, and
+  contribution-specific source-provenance information for Structural
+  Stability Science (SSS), founded by Cara Tonucci.
+  The originating scientific architecture preserves the relationship
+  among the Structural Identification Method (SIM), Structural
+  Stability Science (SSS), and Dimensional Human Field Theory (DHFT).
+  DHFT retains its identity as a foundational explanatory system
+  within SSS, including its co-foundational, non-reducible technical
+  spines of Dimensional Human Physics (DHP) and Dimensional Self
+  Architecture (DSA), together with Identity Harmonics as their
+  architectural bridge domain.
+  The repository provides differentiated scientific reference to
+  Load, Capacity, Boundary, structural mechanics, formalizations,
+  admissibility conditions, structural measurement, and falsifiability.
+  Structural Stability Science additionally encompasses independent
+  Mathematical and Epistemic Research Programs.
+  The Mathematical Research Program includes investigations
+  concerning order preservation, mathematical admissibility,
+  mathematical analysis, dynamical systems, Navier-Stokes evolution,
+  Adjoint Gain Theory, operator theory, Fourier observability,
+  spectral obstructions, and nonlinear correction.
+  The Epistemic Research Program includes investigations concerning
+  Scientific Agency, Research-Process Provenance, Source Integrity,
+  Structural Correspondence, Evidentiary-Relationship Integrity,
+  Investigative State, Epistemic Substitution, Computational
+  Substitution, Dependent Corroboration, and Architectural
+  Identifiability.
+  Associated methodological investigations concern researcher-directed
+  scientific discovery, AI-assisted scientific interlocution,
+  methodological transfer, empirical operationalization, and
+  preservation of scientific relationships across investigation.
+  The independent research programs retain their respective
+  scientific objects, publication lineages, methodological conditions,
+  assumptions, findings, and verification requirements.
+  Placement within SSS does not independently establish derivation
+  from DHFT or scientific equivalence among differentiated
+  research contributions.
+  Originating DOI-bearing publications retain primary authority
+  over their respective scientific contributions.
+  Scientific source authority remains distinguishable from
+  independent mathematical verification, empirical adjudication,
+  and scholarly examination.
+  Somatic Rising Institute (SRI) provides institutional scientific
+  research organization, scientific stewardship, source governance,
+  and research access.
+  All The Way Up Namaste (ATWU) retains its separately classified
+  downstream professional and commercial architecture.
 
 doi: "10.5281/zenodo.20313823"
 
@@ -49,27 +78,57 @@ keywords:
   - "Dimensional Human Field Theory"
   - "Dimensional Human Physics"
   - "Dimensional Self Architecture"
+  - "Identity Harmonics"
+  - "Load"
+  - "Capacity"
+  - "Boundary"
+  - "Structural Stability"
+  - "Structural Drift"
+  - "Ambient Load"
+  - "Structural Mechanics"
+  - "Structural Measurement"
+  - "Falsifiability"
   - "Independent Mathematical Research"
   - "Order Preservation"
   - "Mathematical Admissibility"
   - "Mathematical Analysis"
   - "Dynamical Systems"
   - "Navier-Stokes Equations"
+  - "Adjoint Gain Theory"
   - "Operator Theory"
-  - "Observability"
-  - "Load"
-  - "Capacity"
-  - "Boundary"
+  - "Fourier Observability"
+  - "Spectral Obstructions"
+  - "Independent Epistemic Research"
+  - "Scientific Agency"
+  - "Scientific Representation"
+  - "Scientific Authority"
+  - "Source Integrity"
+  - "Structural Correspondence"
+  - "Evidentiary-Relationship Integrity"
+  - "Investigative State"
+  - "Epistemic Substitution"
+  - "Computational Substitution"
+  - "Dependent Corroboration"
+  - "Architectural Identifiability"
+  - "Research-Process Provenance"
+  - "Researcher-Directed Mathematical Discovery"
+  - "AI-Assisted Scientific Interlocution"
+  - "Scientific Research Methodology"
+  - "Scientific Provenance"
   - "Scientific Source Records"
   - "Scientific Attribution"
   - "Source Provenance"
   - "Scientific Governance"
+  - "Institutional Scientific Stewardship"
+  - "Somatic Rising Institute"
 
 preferred-citation:
   type: generic
   authors:
     - family-names: "Tonucci"
       given-names: "Cara"
+      orcid: "https://orcid.org/0009-0003-9048-5821"
+      affiliation: "Somatic Rising Institute"
   title: "Structural Stability Science (SSS): Scientific Repository and Source Navigation"
   year: 2026
   doi: "10.5281/zenodo.20313823"
