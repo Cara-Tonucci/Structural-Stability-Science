@@ -18,9 +18,9 @@ title: "Structural Stability Science (SSS): Scientific Repository and Source Nav
 
 abstract: >-
   Secondary scientific repository providing architectural identification,
-  technical reference, preservation, research navigation, and
-  contribution-specific source-provenance information for Structural
-  Stability Science (SSS), founded by Cara Tonucci.
+  technical reference, preservation, research navigation, machine-readable
+  scientific representation, and contribution-specific source-provenance
+  information for Structural Stability Science (SSS), founded by Cara Tonucci.
   The originating scientific architecture preserves the relationship
   among the Structural Identification Method (SIM), Structural
   Stability Science (SSS), and Dimensional Human Field Theory (DHFT).
@@ -33,30 +33,59 @@ abstract: >-
   Load, Capacity, Boundary, structural mechanics, formalizations,
   admissibility conditions, structural measurement, and falsifiability.
   Structural Stability Science additionally encompasses independent
-  Mathematical and Epistemic Research Programs.
+  Mathematical and Epistemic Research Programs, Economic Research,
+  cross-language scientific investigations, and associated methodological
+  and domain-specific scientific investigations.
   The Mathematical Research Program includes investigations
   concerning order preservation, mathematical admissibility,
   mathematical analysis, dynamical systems, Navier-Stokes evolution,
   Adjoint Gain Theory, operator theory, Fourier observability,
   spectral obstructions, and nonlinear correction.
   The Epistemic Research Program includes investigations concerning
-  Scientific Agency, Research-Process Provenance, Source Integrity,
-  Structural Correspondence, Evidentiary-Relationship Integrity,
-  Investigative State, Epistemic Substitution, Computational
-  Substitution, Dependent Corroboration, and Architectural
-  Identifiability.
+  Scientific Agency, Scientific Attribution, Attributed Authority,
+  Originating Scientific Claim, Scientific Contribution,
+  Research-Process Provenance, Verification Event, Scientific
+  Representation, Investigative State, Originating Scientific
+  Architecture, Source Integrity, Structural Correspondence,
+  Evidentiary-Relationship Integrity, Epistemic Substitution,
+  Computational Substitution, Dependent Corroboration, and
+  Architectural Identifiability.
+  The Economic Research Program encompasses investigations of
+  structural conditions governing Capacity, value, opportunity,
+  intellectual production, and economic participation.
+  Associated research directions include Economics of Capacity
+  and Load Distribution, Economics of Scientific Innovation,
+  Epistemic Infrastructure and Intellectual Value, Commercial
+  Intermediation and Opportunity Identification, Institutional
+  Optimization and Economic Displacement, and Decision Integrity
+  and Capital Allocation.
+  Cross-Language Structural Equivalence and Scientific Representation
+  is an independent institutional research program at Somatic Rising
+  Institute (SRI).
+  Its research directions include cross-language structural
+  equivalence, causal and grammatical order, methodological transfer,
+  machine-mediated linguistic transformation, multilingual scientific
+  diffusion, and empirical and formal investigation.
+  Spanish provides an initial language instantiation and investigative
+  context.
   Associated methodological investigations concern researcher-directed
   scientific discovery, AI-assisted scientific interlocution,
   methodological transfer, empirical operationalization, and
   preservation of scientific relationships across investigation.
-  The independent research programs retain their respective
-  scientific objects, publication lineages, methodological conditions,
-  assumptions, findings, and verification requirements.
+  Individual research programs retain their respective scientific
+  objects, publication lineages, methodological conditions,
+  assumptions, research objectives, investigative status, and
+  verification requirements.
   Placement within SSS does not independently establish derivation
   from DHFT or scientific equivalence among differentiated
   research contributions.
+  Scientific architecture and institutional research organization
+  remain differentiated.
   Originating DOI-bearing publications retain primary authority
   over their respective scientific contributions.
+  Originating scientific architecture, scientific representation,
+  scientific attribution, attributed authority, and independent
+  verification retain their respective scientific identities.
   Scientific source authority remains distinguishable from
   independent mathematical verification, empirical adjudication,
   and scholarly examination.
@@ -79,6 +108,7 @@ keywords:
   - "Dimensional Human Physics"
   - "Dimensional Self Architecture"
   - "Identity Harmonics"
+  - "Originating Scientific Architecture"
   - "Load"
   - "Capacity"
   - "Boundary"
@@ -100,8 +130,14 @@ keywords:
   - "Spectral Obstructions"
   - "Independent Epistemic Research"
   - "Scientific Agency"
+  - "Scientific Attribution"
+  - "Attributed Authority"
+  - "Originating Scientific Claim"
+  - "Scientific Contribution"
+  - "Verification Event"
   - "Scientific Representation"
   - "Scientific Authority"
+  - "Epistemic Status"
   - "Source Integrity"
   - "Structural Correspondence"
   - "Evidentiary-Relationship Integrity"
@@ -111,14 +147,33 @@ keywords:
   - "Dependent Corroboration"
   - "Architectural Identifiability"
   - "Research-Process Provenance"
+  - "Economic Research Program"
+  - "Economics of Capacity and Load Distribution"
+  - "Economics of Scientific Innovation"
+  - "Epistemic Infrastructure and Intellectual Value"
+  - "Commercial Intermediation and Opportunity Identification"
+  - "Institutional Optimization and Economic Displacement"
+  - "Decision Integrity and Capital Allocation"
+  - "Economic Participation"
+  - "Intellectual Production"
+  - "Cross-Language Research Program"
+  - "Cross-Language Structural Equivalence"
+  - "Cross-Language Scientific Representation"
+  - "Causal and Grammatical Order"
+  - "Methodological Transfer"
+  - "Machine-Mediated Linguistic Transformation"
+  - "Multilingual Scientific Diffusion"
+  - "Language Instantiation"
+  - "Spanish-Language Scientific Records"
   - "Researcher-Directed Mathematical Discovery"
   - "AI-Assisted Scientific Interlocution"
   - "Scientific Research Methodology"
   - "Scientific Provenance"
   - "Scientific Source Records"
-  - "Scientific Attribution"
   - "Source Provenance"
   - "Scientific Governance"
+  - "Machine-Readable Scientific Architecture"
+  - "Institutional Scientific Research"
   - "Institutional Scientific Stewardship"
   - "Somatic Rising Institute"
 
